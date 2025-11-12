@@ -1,0 +1,8 @@
+# ignore no modules
+/node_modules
+
+# ignore environment variables
+.env 
+
+# ingnore Vs Code settings
+.vscode
